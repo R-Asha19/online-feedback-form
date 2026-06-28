@@ -1,0 +1,135 @@
+/* index.css — Global reset, CSS variables, and base styles */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* ── Brand Palette ────────────────────────────────── */
+  --clr-primary:        #2563EB;
+  --clr-primary-dark:   #1D4ED8;
+  --clr-primary-light:  #EFF6FF;
+  --clr-primary-hover:  #3B82F6;
+
+  --clr-success:        #22C55E;
+  --clr-success-light:  #F0FDF4;
+  --clr-danger:         #EF4444;
+  --clr-danger-light:   #FEF2F2;
+  --clr-warning:        #F59E0B;
+  --clr-warning-light:  #FFFBEB;
+
+  /* ── Neutrals ─────────────────────────────────────── */
+  --clr-bg:             #F5F7FA;
+  --clr-bg-alt:         #EEF2F7;
+  --clr-card:           #FFFFFF;
+  --clr-border:         #E2E8F0;
+  --clr-border-focus:   #93C5FD;
+
+  --clr-text:           #0F172A;
+  --clr-text-muted:     #64748B;
+  --clr-text-light:     #94A3B8;
+
+  /* ── Star Color ───────────────────────────────────── */
+  --clr-star:           #F59E0B;
+  --clr-star-empty:     #CBD5E1;
+
+  /* ── Shadows ──────────────────────────────────────── */
+  --shadow-xs:  0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm:  0 2px 8px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.04);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.04);
+  --shadow-lg:  0 10px 32px rgba(0,0,0,0.10), 0 4px 12px rgba(0,0,0,0.05);
+  --shadow-primary: 0 4px 14px rgba(37,99,235,0.30);
+
+  /* ── Radii ────────────────────────────────────────── */
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-full: 9999px;
+
+  /* ── Typography ──────────────────────────────────── */
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body:    'Inter', sans-serif;
+
+  /* ── Transitions ──────────────────────────────────── */
+  --transition:   all 0.2s ease;
+  --transition-slow: all 0.35s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ── Utility: visually-hidden ────────────────────────── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ── Scrollbar ──────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--clr-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--clr-border);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--clr-text-light);
+}

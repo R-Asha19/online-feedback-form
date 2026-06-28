@@ -1,0 +1,5 @@
+/* Home.css */
+
+.home {
+  min-height: calc(100vh - 68px - 88px);
+}

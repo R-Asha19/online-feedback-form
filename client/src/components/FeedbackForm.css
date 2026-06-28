@@ -1,0 +1,354 @@
+/* FeedbackForm.css */
+
+/* ── Card ───────────────────────────────────────────── */
+.feedback-form-card {
+  background: var(--clr-card);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.feedback-form-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 28px 28px 0;
+  margin-bottom: 24px;
+}
+
+.feedback-form-icon {
+  font-size: 1.8rem;
+  width: 52px;
+  height: 52px;
+  background: var(--clr-primary-light);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.feedback-form-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--clr-text);
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.feedback-form-subtitle {
+  font-size: 0.85rem;
+  color: var(--clr-text-muted);
+}
+
+/* ── Form ───────────────────────────────────────────── */
+.feedback-form {
+  padding: 0 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ── Form Group ─────────────────────────────────────── */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--clr-text);
+  letter-spacing: 0.01em;
+}
+
+.required-mark {
+  color: var(--clr-danger);
+  margin-left: 2px;
+}
+
+/* ── Inputs ─────────────────────────────────────────── */
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  color: var(--clr-text);
+  background: var(--clr-card);
+  transition: var(--transition);
+  outline: none;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: var(--clr-text-light);
+}
+
+.form-input:hover,
+.form-select:hover,
+.form-textarea:hover {
+  border-color: var(--clr-text-light);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--clr-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.has-error .form-input,
+.has-error .form-select,
+.has-error .form-textarea {
+  border-color: var(--clr-danger);
+}
+
+.has-error .form-input:focus,
+.has-error .form-select:focus,
+.has-error .form-textarea:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12);
+}
+
+/* ── Select ─────────────────────────────────────────── */
+.select-wrapper {
+  position: relative;
+}
+
+.form-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.select-arrow {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--clr-text-muted);
+  font-size: 0.75rem;
+}
+
+/* ── Textarea ───────────────────────────────────────── */
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.textarea-footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: -4px;
+}
+
+.char-counter {
+  font-size: 0.78rem;
+  color: var(--clr-text-light);
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.char-counter--warn {
+  color: var(--clr-warning);
+  font-weight: 600;
+}
+
+/* ── Error messages ─────────────────────────────────── */
+.form-error {
+  font-size: 0.8rem;
+  color: var(--clr-danger);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.form-error::before {
+  content: '⚠ ';
+}
+
+/* ── Star Rating ────────────────────────────────────── */
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--clr-star-empty);
+  transition: transform 0.15s ease, color 0.15s ease;
+  padding: 2px;
+  line-height: 1;
+  user-select: none;
+}
+
+.star-btn:hover,
+.star-btn.active {
+  color: var(--clr-star);
+}
+
+.star-btn:hover {
+  transform: scale(1.2);
+}
+
+.star-btn.active {
+  transform: scale(1.05);
+}
+
+.star-btn:active {
+  transform: scale(0.95);
+}
+
+.star-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--clr-primary);
+  margin-left: 6px;
+  background: var(--clr-primary-light);
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+}
+
+/* ── Submit Button ──────────────────────────────────── */
+.submit-btn {
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--clr-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 6px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: var(--clr-primary-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-primary);
+}
+
+.submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.submit-btn-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* ── Spinner ────────────────────────────────────────── */
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2.5px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Success / Error Banners ────────────────────────── */
+.form-success-banner,
+.form-error-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 18px;
+  margin: 0 28px 16px;
+  border-radius: var(--radius-sm);
+  animation: fadeIn 0.3s ease;
+}
+
+.form-success-banner {
+  background: var(--clr-success-light);
+  border: 1px solid #bbf7d0;
+}
+
+.form-error-banner {
+  background: var(--clr-danger-light);
+  border: 1px solid #fecaca;
+}
+
+.form-success-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.form-success-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #166534;
+  margin-bottom: 2px;
+}
+
+.form-success-desc {
+  font-size: 0.82rem;
+  color: #15803d;
+}
+
+.form-error-banner p {
+  font-size: 0.88rem;
+  color: #991b1b;
+  font-weight: 500;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Responsive ─────────────────────────────────────── */
+@media (max-width: 640px) {
+  .feedback-form-header {
+    padding: 20px 20px 0;
+  }
+
+  .feedback-form {
+    padding: 0 20px 20px;
+  }
+
+  .form-success-banner,
+  .form-error-banner {
+    margin: 0 20px 16px;
+  }
+
+  .star-btn {
+    font-size: 1.6rem;
+  }
+}

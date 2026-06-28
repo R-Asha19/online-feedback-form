@@ -1,0 +1,179 @@
+/* FeedbackCard.css */
+
+.feedback-card {
+  background: var(--clr-card);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  animation: cardIn 0.3s ease forwards;
+}
+
+.feedback-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+  border-color: var(--clr-border-focus);
+}
+
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Header ─────────────────────────────────────────── */
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* ── Avatar ─────────────────────────────────────────── */
+.card-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+  letter-spacing: -0.01em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ── Meta ───────────────────────────────────────────── */
+.card-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.card-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.card-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--clr-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-email {
+  font-size: 0.78rem;
+  color: var(--clr-text-light);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Category Badge ─────────────────────────────────── */
+.card-category-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+/* ── Delete Button ──────────────────────────────────── */
+.card-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  color: var(--clr-text-light);
+  transition: var(--transition);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+}
+
+.card-delete-btn:hover {
+  background: var(--clr-danger-light);
+  color: var(--clr-danger);
+}
+
+/* ── Stars ──────────────────────────────────────────── */
+.card-stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.card-star {
+  font-size: 1rem;
+  color: var(--clr-star-empty);
+  line-height: 1;
+}
+
+.card-star.filled {
+  color: var(--clr-star);
+}
+
+.card-rating-text {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--clr-text-muted);
+  margin-left: 6px;
+  background: var(--clr-bg-alt);
+  padding: 1px 7px;
+  border-radius: var(--radius-full);
+}
+
+/* ── Feedback Text ──────────────────────────────────── */
+.card-feedback {
+  font-size: 0.88rem;
+  color: var(--clr-text-muted);
+  line-height: 1.65;
+  border-left: 3px solid var(--clr-primary-light);
+  padding-left: 12px;
+  margin: 0;
+}
+
+/* ── Footer ─────────────────────────────────────────── */
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 8px;
+  border-top: 1px solid var(--clr-border);
+  margin-top: 4px;
+}
+
+.card-date {
+  font-size: 0.75rem;
+  color: var(--clr-text-light);
+}
+
+/* ── Responsive ─────────────────────────────────────── */
+@media (max-width: 480px) {
+  .feedback-card {
+    padding: 16px;
+  }
+
+  .card-avatar {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+}
